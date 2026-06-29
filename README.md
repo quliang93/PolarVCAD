@@ -1,0 +1,1 @@
+## Vision-Centric Circular Accessible Depth: A Height-Guided \\Polar BEV Framework for UGV Traversability Estimation
