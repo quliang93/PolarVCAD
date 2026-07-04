@@ -1,8 +1,6 @@
 # PolarVCAD
 
-This repository contains the official implementation of the paper **"XXX"**, submitted to IEEE Robotics and Automation Letters (RA-L).
-
-<!-- TODO: Fill in a short abstract / method overview here once the paper text is finalized. -->
+Circular Accessible Depth (CAD) is a lightweight traversability representation for autonomous navigation: instead of building a dense occupancy grid or relying on predefined obstacle categories, it directly estimates, along each direction around the ego vehicle, how far the vehicle can travel before hitting an obstacle. CAD was originally computed from LiDAR. **PolarVCAD** predicts it from surround-view cameras alone. It represents CAD natively in a polar BEV grid and uses the per-grid **height** — supervised from LiDAR only at training time — as a geometric prior to guide the PV-to-BEV view transformation, making the 2D-to-3D projection well-posed without any LiDAR input at inference time.
 
 **_Performance of PolarVCAD on nuScenes-CAD Benchmark_**
 
@@ -159,4 +157,7 @@ Example output (PV projection on the left, BEV render on the right):
 
 ## Acknowledgements
 
-<!-- TODO: Fill in acknowledgements -->
+Many thanks to the following open-source projects:
+
+- [PolarBEV](https://github.com/SuperZ-Liu/PolarBEV)
+- [CADLabeler](https://github.com/BruceXSK/CADLabeler)
