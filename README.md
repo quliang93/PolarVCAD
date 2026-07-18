@@ -116,7 +116,7 @@ Checkpoints are saved to `checkpoints/PolarVCAD/` every 10 validation epochs. Th
 
 ## Evaluation
 
-Download the pre-trained checkpoint [polarvcad_effb4_224x480.pth](https://drive.google.com/file/d/1ZRTf9ITOwRp8-J5YEuwPSPsWRE4NQTs-/view?usp=sharing) and place it under `checkpoints/`:
+Download the checkpoint [polarvcad_effb4_224x480.pth](https://drive.google.com/file/d/1ZRTf9ITOwRp8-J5YEuwPSPsWRE4NQTs-/view?usp=sharing) and place it under `checkpoints/`:
 
 ```
 checkpoints/
